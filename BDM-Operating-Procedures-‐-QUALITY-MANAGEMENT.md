@@ -86,8 +86,3 @@
    - Change management
    - Progress monitoring
    - Success validation
-
-Should I:
-1. Elaborate any section?
-2. Add more assets?
-3. Proceed to next section?

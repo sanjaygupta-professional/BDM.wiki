@@ -87,7 +87,3 @@
    - Progress tracking
    - Success validation
 
-Would you like me to:
-1. Elaborate on any section?
-2. Add more assets?
-3. Proceed to next section?
